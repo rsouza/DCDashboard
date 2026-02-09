@@ -1,0 +1,215 @@
+/* FGV DINT Custom Styling */
+
+:root {
+    --fgv-primary-blue: #058ed0;
+    --fgv-white: #FFFFFF;
+    --fgv-dark: #2c3e50;
+    --fgv-light-gray: #f8f9fa;
+    --fgv-border: #e0e0e0;
+}
+
+/* Logo styling */
+.fgv-logo {
+    display: inline-block;
+    transition: opacity 0.3s ease;
+}
+
+.fgv-logo:hover {
+    opacity: 0.8;
+}
+
+/* Main container */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--fgv-light-gray);
+    color: var(--fgv-dark);
+}
+
+/* Header styling */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--fgv-dark);
+    font-weight: 600;
+}
+
+h1 {
+    color: var(--fgv-primary-blue);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Card styling */
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+    background-color: var(--fgv-white);
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(5, 142, 208, 0.15);
+}
+
+.card-title {
+    color: var(--fgv-primary-blue);
+    font-weight: 600;
+}
+
+/* Button styling */
+.btn-primary {
+    background-color: var(--fgv-primary-blue);
+    border-color: var(--fgv-primary-blue);
+    font-weight: 500;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #047ab8;
+    border-color: #047ab8;
+    box-shadow: 0 4px 8px rgba(5, 142, 208, 0.3);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: var(--fgv-dark);
+    border-color: var(--fgv-dark);
+    border-radius: 4px;
+}
+
+.btn-secondary:hover {
+    background-color: #1a252f;
+    border-color: #1a252f;
+}
+
+/* Upload area styling */
+#upload-data > div {
+    border: 2px dashed var(--fgv-primary-blue);
+    background-color: rgba(5, 142, 208, 0.05);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#upload-data > div:hover {
+    border-color: #047ab8;
+    background-color: rgba(5, 142, 208, 0.1);
+}
+
+#upload-data a {
+    color: var(--fgv-primary-blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Alert styling */
+.alert-success {
+    background-color: rgba(5, 142, 208, 0.1);
+    border-color: var(--fgv-primary-blue);
+    color: var(--fgv-dark);
+}
+
+.alert-info {
+    background-color: rgba(5, 142, 208, 0.08);
+    border-color: var(--fgv-primary-blue);
+    color: var(--fgv-dark);
+}
+
+/* Table styling */
+.table {
+    color: var(--fgv-dark);
+}
+
+.table thead th {
+    background-color: var(--fgv-primary-blue);
+    color: var(--fgv-white);
+    border: none;
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(5, 142, 208, 0.05);
+}
+
+/* Dropdown styling */
+.Select-control {
+    border-color: var(--fgv-border);
+    border-radius: 4px;
+}
+
+.Select-control:hover {
+    border-color: var(--fgv-primary-blue);
+}
+
+.Select-menu-outer {
+    border-color: var(--fgv-primary-blue);
+    border-radius: 4px;
+}
+
+.Select-option.is-selected {
+    background-color: var(--fgv-primary-blue);
+}
+
+.Select-option.is-focused {
+    background-color: rgba(5, 142, 208, 0.1);
+}
+
+/* Date picker styling */
+.DateInput_input {
+    border-color: var(--fgv-border);
+    border-radius: 4px;
+}
+
+.DateInput_input:focus {
+    border-color: var(--fgv-primary-blue);
+}
+
+.CalendarDay__selected {
+    background: var(--fgv-primary-blue);
+    border-color: var(--fgv-primary-blue);
+}
+
+.CalendarDay__selected:hover {
+    background: #047ab8;
+    border-color: #047ab8;
+}
+
+/* Horizontal rule */
+hr {
+    border-color: var(--fgv-primary-blue);
+    opacity: 0.3;
+}
+
+/* Plotly chart customization */
+.js-plotly-plot .plotly .modebar {
+    background-color: transparent !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn {
+    color: var(--fgv-primary-blue) !important;
+}
+
+/* Container spacing */
+.container-fluid {
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+}
+
+/* Statistics summary styling */
+#stats-summary h6 {
+    color: var(--fgv-primary-blue);
+    font-weight: 600;
+    border-bottom: 2px solid var(--fgv-primary-blue);
+    padding-bottom: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 990px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+}
